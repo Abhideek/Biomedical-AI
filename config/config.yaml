@@ -1,0 +1,335 @@
+# ==============================================================
+# Drug Repurposing Project — Configuration
+# ==============================================================
+# Loaded by src/core/config_loader.py
+# Environment variables override these values via .env file.
+# ==============================================================
+
+project:
+  name: "Drug Repurposing Project"
+  version: "1.0.0"
+  description: >
+    Production-grade biomedical AI platform for drug repurposing
+    using Knowledge Graphs, ComplEx, RGCN, BioBERT, and Phi-3 mini.
+  environment: development
+  debug: false
+  timezone: UTC
+
+# ──────────────────────────────────────────────────────────────
+data:
+  base_dir: "./data"
+  raw_dir: "./data/raw"
+  processed_dir: "./data/processed"
+  embeddings_dir: "./data/embeddings"
+
+  drkg:
+    edges_file: "drkg.tsv"
+    entities_file: "drkg_entities.tsv"
+    # Use curated subset by default; set full: true to use full DRKG
+    use_full: false
+    curated_size: 50000
+
+  entity_mapping:
+    path: "./data/processed/entity_mapping.csv"
+    columns: [id, name, type, synonyms]
+
+  known_associations:
+    path: "./data/processed/drug_disease_known.csv"
+    columns: [drug_id, disease_id, drug_name, disease_name, source]
+
+  survival:
+    path: "./data/processed/survival_data.csv"
+    time_column: "days_to_approval"
+    event_column: "approved"
+
+  adverse_events:
+    path: "./data/processed/adverse_events.csv"
+    severity_column: "severity"  # mild | moderate | severe | fatal
+
+  feedback:
+    db_path: "./data/processed/feedback.db"
+
+# ──────────────────────────────────────────────────────────────
+neo4j:
+  uri: "bolt://localhost:7687"
+  user: "neo4j"
+  password: "drp_secure_password"
+  database: "neo4j"
+  max_connection_pool_size: 50
+  connection_timeout: 30
+  max_retry_time: 30
+  encrypted: false
+
+  # Graph schema
+  node_labels:
+    drug: Drug
+    disease: Disease
+    gene: Gene
+    pathway: Pathway
+    symptom: Symptom
+    side_effect: SideEffect
+
+  relationship_types:
+    treats: TREATS
+    palliates: PALLIATES
+    causes: CAUSES
+    binds: BINDS
+    inhibits: INHIBITS
+    activates: ACTIVATES
+    upregulates: UPREGULATES
+    downregulates: DOWNREGULATES
+    associated_with: ASSOCIATED_WITH
+    interacts_with: INTERACTS_WITH
+    contraindicated_with: CONTRAINDICATED_WITH
+    metabolized_by: METABOLIZED_BY
+
+  # Indexes to create on startup
+  indexes:
+    - label: Drug
+      property: id
+    - label: Drug
+      property: name
+    - label: Disease
+      property: id
+    - label: Disease
+      property: name
+    - label: Gene
+      property: id
+    - label: Gene
+      property: symbol
+
+# ──────────────────────────────────────────────────────────────
+models:
+  base_dir: "./models"
+
+  biobert:
+    name: "dmis-lab/biobert-base-cased-v1.2"
+    cache_dir: "./models/biobert_cache"
+    max_length: 512
+    batch_size: 16
+    device: "cpu"
+    # Fine-tuned weights (optional override)
+    fine_tuned_path: null
+
+  complex:
+    checkpoint_dir: "./models/complex_checkpoint"
+    embedding_dim: 256
+    num_epochs: 300
+    learning_rate: 0.001
+    batch_size: 1024
+    loss: "SoftplusLoss"
+    regularizer: "LpRegularizer"
+    regularizer_weight: 1.0e-3
+    negative_sampler: "BasicNegativeSampler"
+    num_negs_per_pos: 5
+    optimizer: "Adam"
+    early_stopping_patience: 20
+    device: "cpu"
+
+  rgcn:
+    checkpoint_path: "./models/rgcn_checkpoint.pt"
+    hidden_channels: 128
+    num_bases: 30
+    num_relations: 50
+    num_layers: 2
+    dropout: 0.2
+    num_epochs: 100
+    learning_rate: 0.001
+    weight_decay: 1.0e-4
+    batch_size: 512
+    device: "cpu"
+
+  faiss:
+    index_path: "./data/embeddings/faiss_index.bin"
+    index_type: "L2"  # L2 | IP
+    dimension: 768    # BioBERT hidden size
+
+  chroma:
+    persist_directory: "./data/embeddings/chroma_db"
+    collection_name: "biomedical_evidence"
+    distance_function: "cosine"
+
+# ──────────────────────────────────────────────────────────────
+graph:
+  max_hops: 2
+  max_neighbors: 50
+  max_path_length: 4
+  relation_weights:
+    TREATS: 1.0
+    PALLIATES: 0.8
+    BINDS: 0.6
+    INHIBITS: 0.6
+    ACTIVATES: 0.6
+    ASSOCIATED_WITH: 0.4
+  # Relations to include for repurposing candidate generation
+  candidate_relations:
+    - BINDS
+    - INHIBITS
+    - ACTIVATES
+    - UPREGULATES
+    - DOWNREGULATES
+
+# ──────────────────────────────────────────────────────────────
+features:
+  enable_neo4j: true
+  enable_networkx_fallback: true  # Use NetworkX if Neo4j unavailable
+  enable_biobert: true
+  enable_complex: true
+  enable_rgcn: true
+  enable_safety_filter: true
+  enable_survival_analysis: true
+  enable_active_learning: true
+  enable_pubmed: true
+  enable_rag: true
+  enable_3d_graph: true
+  enable_feedback: true
+  enable_streaming: true
+
+# ──────────────────────────────────────────────────────────────
+inference:
+  top_k_candidates: 20
+  min_score_threshold: 0.3
+  # Ensemble weights (must sum to 1.0)
+  score_weights:
+    complex_score: 0.40
+    rgcn_score: 0.30
+    biobert_score: 0.20
+    path_score: 0.10
+  # Score normalization method
+  normalization: "min_max"  # min_max | z_score | none
+  # Filter already-known drug-disease pairs
+  filter_known: true
+
+# ──────────────────────────────────────────────────────────────
+safety:
+  threshold: 0.3           # Minimum safety score (0-1) to pass
+  contraindication_strict: true
+  max_adverse_events: 5
+  severity_weights:
+    mild: 0.1
+    moderate: 0.3
+    severe: 0.7
+    fatal: 1.0
+  # Automatic disqualifiers (hard blocks)
+  hard_blocks:
+    - "Teratogenic"
+    - "Cardiotoxic"
+    - "Hepatotoxic"
+    - "Nephrotoxic"
+
+# ──────────────────────────────────────────────────────────────
+survival:
+  alpha: 0.05          # Significance level for log-rank test
+  min_samples: 5       # Minimum sample size for analysis
+  time_unit: "days"
+  # Cox PH model features
+  cox_features:
+    - phase
+    - target_count
+    - pathway_count
+    - safety_score
+  # Kaplan-Meier confidence interval method
+  ci_method: "greenwood"  # greenwood | exponential_greenwood
+
+# ──────────────────────────────────────────────────────────────
+api:
+  host: "0.0.0.0"
+  port: 8000
+  prefix: "/api/v1"
+  reload: true
+  workers: 1
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+  rate_limit_per_minute: 60
+  request_timeout: 300
+  max_upload_size_mb: 10
+
+  # Response caching (seconds)
+  cache_ttl:
+    prediction: 300
+    graph: 600
+    evidence: 3600
+    stats: 60
+
+# ──────────────────────────────────────────────────────────────
+pubmed:
+  email: "researcher@example.com"
+  api_key: ""
+  max_results: 10
+  rate_limit_delay: 0.34   # seconds between requests without API key
+  retries: 3
+  timeout: 30
+
+# ──────────────────────────────────────────────────────────────
+active_learning:
+  batch_size: 10
+  retrain_threshold: 50
+  strategy: "entropy"        # entropy | margin | least_confident
+  query_by_committee: false
+  committee_size: 3
+
+# ──────────────────────────────────────────────────────────────
+logging:
+  level: INFO
+  dir: "./logs"
+  file: "./logs/drp.log"
+  rotation: "10 MB"
+  retention: "30 days"
+  compression: "gz"
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level: <8} | {name}:{function}:{line} — {message}"
+  serialize: false    # set true to output JSON logs
+
+# ──────────────────────────────────────────────────────────────
+frontend:
+  api_base_url: "http://localhost:8000"
+  ws_base_url: "ws://localhost:8000"
+  default_theme: "dark"      # dark | light
+  page_size: 20
+  graph_max_nodes: 150
+  graph_max_edges: 400
+  animation_enabled: true
+  # Table defaults
+  default_sort: "score"
+  default_sort_dir: "desc"
+
+# ──────────────────────────────────────────────────────────────
+llm:
+  # ⚠️  The ONLY LLM permitted in this project is phi3:mini via Ollama.
+  #     No other model (Llama, Mistral, GPT, Claude, Gemini, etc.) is used.
+  enabled: true
+  provider: "ollama"
+  model_primary: "phi3:mini"
+  model_fallback: "phi3:mini"
+
+  ollama:
+    base_url: "http://localhost:11434"
+    timeout: 120
+    max_tokens: 512
+    temperature: 0.2
+    top_p: 0.9
+    repeat_penalty: 1.1
+    num_ctx: 4096
+
+  # RAG configuration
+  rag:
+    enabled: true
+    chunk_size: 512
+    chunk_overlap: 64
+    top_k_documents: 5
+    similarity_threshold: 0.7
+    max_context_tokens: 2048
+
+  # Summarisation prompts (system prompts for Phi-3 mini)
+  prompts:
+    summarise_evidence: >
+      You are a biomedical researcher assistant. Summarise the following
+      PubMed abstracts about the relationship between {drug} and {disease}.
+      Focus on: mechanism of action, clinical evidence, limitations.
+      Be concise, factual, and cite key findings. Use plain English.
+
+    explain_prediction: >
+      You are a biomedical researcher assistant. Explain why {drug} is a
+      candidate for repurposing to treat {disease}, based on the following
+      knowledge graph evidence. Focus on biological plausibility.
+      Be concise and factual.

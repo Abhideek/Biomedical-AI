@@ -1,0 +1,104 @@
+id,name,type
+Disease::MESH::D000544,Alzheimer's Disease,Disease
+Disease::MESH::D001943,Breast Cancer,Disease
+Disease::MESH::C000657245,COVID-19,Disease
+Disease::MESH::D003093,"Colitis, Ulcerative",Disease
+Disease::MESH::D015179,Colorectal Cancer,Disease
+Disease::MESH::D003866,Depression,Disease
+Disease::MESH::D006333,Heart Failure,Disease
+Disease::MESH::D006509,Hepatitis B,Disease
+Disease::MESH::D006973,Hypertension,Disease
+Disease::MESH::D007239,Infection,Disease
+Disease::MESH::D008175,Lung Cancer,Disease
+Disease::MESH::D009103,Multiple Sclerosis,Disease
+Disease::MESH::D009765,Obesity,Disease
+Disease::MESH::D010146,Pain,Disease
+Disease::MESH::D010300,Parkinson's Disease,Disease
+Disease::MESH::D011471,Prostate Cancer,Disease
+Disease::MESH::D001172,Rheumatoid Arthritis,Disease
+Disease::MESH::D012559,Schizophrenia,Disease
+Disease::MESH::D020246,Stroke,Disease
+Disease::MESH::D003920,Type 2 Diabetes Mellitus,Disease
+Compound::DRUGBANK::DB00316,Acetaminophen,Drug
+Compound::DRUGBANK::DB00234,Amlodipine,Drug
+Compound::DRUGBANK::DB00945,Aspirin,Drug
+Compound::DRUGBANK::DB00993,Azathioprine,Drug
+Compound::DRUGBANK::DB00612,Bisoprolol,Drug
+Compound::DRUGBANK::DB00482,Celecoxib,Drug
+Compound::DRUGBANK::DB00608,Chloroquine,Drug
+Compound::DRUGBANK::DB08913,Dapagliflozin,Drug
+Compound::DRUGBANK::DB01234,Dexamethasone,Drug
+Compound::DRUGBANK::DB01248,Docetaxel,Drug
+Compound::DRUGBANK::DB00460,Doxorubicin,Drug
+Compound::DRUGBANK::DB00530,Erlotinib,Drug
+Compound::DRUGBANK::DB01175,Escitalopram,Drug
+Compound::DRUGBANK::DB00693,Fluorouracil,Drug
+Compound::DRUGBANK::DB00472,Fluoxetine,Drug
+Compound::DRUGBANK::DB00674,Galantamine,Drug
+Compound::DRUGBANK::DB00502,Haloperidol,Drug
+Compound::DRUGBANK::DB00619,Imatinib,Drug
+Compound::DRUGBANK::DB01006,Letrozole,Drug
+Compound::DRUGBANK::DB00275,Levodopa,Drug
+Compound::DRUGBANK::DB01590,Lisinopril,Drug
+Compound::DRUGBANK::DB01043,Memantine,Drug
+Compound::DRUGBANK::DB00331,Metformin,Drug
+Compound::DRUGBANK::DB00563,Methotrexate,Drug
+Compound::DRUGBANK::DB01229,Paclitaxel,Drug
+Compound::DRUGBANK::DB00413,Pramipexole,Drug
+Compound::DRUGBANK::DB14761,Remdesivir,Drug
+Compound::DRUGBANK::DB00734,Risperidone,Drug
+Compound::DRUGBANK::DB00277,Rivastigmine,Drug
+Compound::DRUGBANK::DB01098,Rosuvastatin,Drug
+Compound::DRUGBANK::DB00641,Simvastatin,Drug
+Compound::DRUGBANK::DB00877,Sirolimus,Drug
+Compound::DRUGBANK::DB06203,Sitagliptin,Drug
+Compound::DRUGBANK::DB01268,Sunitinib,Drug
+Compound::DRUGBANK::DB01009,Tamoxifen,Drug
+Compound::DRUGBANK::DB00344,Venlafaxine,Drug
+Compound::DRUGBANK::DB00682,Warfarin,Drug
+Gene::NCBI::25,ABL1,Gene
+Gene::NCBI::207,AKT1,Gene
+Gene::NCBI::348,APOE,Gene
+Gene::NCBI::351,APP,Gene
+Gene::NCBI::558,AXL,Gene
+Gene::NCBI::596,BCL2,Gene
+Gene::NCBI::672,BRCA1,Gene
+Gene::NCBI::675,BRCA2,Gene
+Gene::NCBI::1019,CDK4,Gene
+Gene::NCBI::1021,CDK6,Gene
+Gene::NCBI::1499,CTNNB1,Gene
+Gene::NCBI::1956,EGFR,Gene
+Gene::NCBI::2099,ESR1,Gene
+Gene::NCBI::2100,ESR2,Gene
+Gene::NCBI::2308,FOXO1,Gene
+Gene::NCBI::6929,HBB,Gene
+Gene::NCBI::3091,HIF1A,Gene
+Gene::NCBI::3476,IGFBP1,Gene
+Gene::NCBI::3569,IL6,Gene
+Gene::NCBI::3643,INSR,Gene
+Gene::NCBI::3791,KDR,Gene
+Gene::NCBI::3845,KRAS,Gene
+Gene::NCBI::3930,LBR,Gene
+Gene::NCBI::10q23,LRRK2,Gene
+Gene::NCBI::5602,MAPK10,Gene
+Gene::NCBI::4137,MAPT,Gene
+Gene::NCBI::4233,MET,Gene
+Gene::NCBI::2475,MTOR,Gene
+Gene::NCBI::4609,MYC,Gene
+Gene::NCBI::4613,MYCN,Gene
+Gene::NCBI::9,NAT1,Gene
+Gene::NCBI::4846,NOS3,Gene
+Gene::NCBI::5295,PIK3CA,Gene
+Gene::NCBI::65018,PINK1,Gene
+Gene::NCBI::5566,PRKAA1,Gene
+Gene::NCBI::5663,PSEN1,Gene
+Gene::NCBI::5664,PSEN2,Gene
+Gene::NCBI::5728,PTEN,Gene
+Gene::NCBI::5894,RAF1,Gene
+Gene::NCBI::6622,SNCA,Gene
+Gene::NCBI::6714,SRC,Gene
+Gene::NCBI::6850,SYK,Gene
+Gene::NCBI::7040,TGFB1,Gene
+Gene::NCBI::7124,TNF,Gene
+Gene::NCBI::7157,TP53,Gene
+Gene::NCBI::7422,VEGFA,Gene

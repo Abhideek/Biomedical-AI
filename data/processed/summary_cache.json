@@ -1,0 +1,632 @@
+{
+  "a0dbf334a78e07fb69cc980cf32f22b8": {
+    "summary": "Sirolimus, a calcineurin inhibitor, has been associated with a reduced prevalence of dementia, including Alzheimer's disease (AD), in a study with a small cohort (PMID 37574739). However, the findings have not been replicated in larger studies, and the mechanisms and sites of action remain unclear. In silico analysis of molecular pathways in the entorhinal cortex, a brain region affected early in AD, suggests potential repurposing of drugs like rapamycin, an mTOR inhibitor, which has shown beneficial effects in mouse models of AD (PMID 38575854). Rapamycin treatment in humans has demonstrated cognitive benefits, reduced amyloid oligomers, and normalized synaptic plasticity and cerebral glucose uptake. Although rapamycin's pharmacokinetics under intermittent dosing regimens in early-stage AD patients are not fully characterized, initial pharmacokinetic studies in this setting are underway (PMID 41046300).\n\n\nWhile Sirolimus has not been directly studied for AD, its potential as a CNI in reducing dementia prevalence suggests a possible link to mechanisms",
+    "citations": [
+      {
+        "pmid": "37574739",
+        "title": "Reduced Prevalence of Dementia in Patients Prescribed Tacrolimus, Sirolimus, or Cyclosporine.",
+        "year": 2023,
+        "authors": "Silva et al.",
+        "journal": "Journal of Alzheimer's disease : JAD",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37574739/"
+      },
+      {
+        "pmid": "35456509",
+        "title": "Characterization of Altered Molecular Pathways in the Entorhinal Cortex of Alzheimer's Disease Patients and In Silico Prediction of Potential Repurposable Drugs.",
+        "year": 2022,
+        "authors": "Fagone et al.",
+        "journal": "Genes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35456509/"
+      },
+      {
+        "pmid": "31759088",
+        "title": "Prolyl oligopeptidase inhibition activates autophagy via protein phosphatase 2A.",
+        "year": 2020,
+        "authors": "Svarcbahs et al.",
+        "journal": "Pharmacological research",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31759088/"
+      },
+      {
+        "pmid": "38575854",
+        "title": "Evaluating the effect of rapamycin treatment in Alzheimer's disease and aging using in vivo imaging: the ERAP phase IIa clinical study protocol.",
+        "year": 2024,
+        "authors": "Svensson et al.",
+        "journal": "BMC neurology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38575854/"
+      },
+      {
+        "pmid": "41046300",
+        "title": "Pharmacokinetic analysis of intermittent rapamycin administration in early-stage Alzheimer's Disease.",
+        "year": 2026,
+        "authors": "Wallgren et al.",
+        "journal": "GeroScience",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41046300/"
+      },
+      {
+        "pmid": "36294870",
+        "title": "Identification of Potential Repurposable Drugs in Alzheimer's Disease Exploiting a Bioinformatics Analysis.",
+        "year": 2022,
+        "authors": "Fiscon et al.",
+        "journal": "Journal of personalized medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36294870/"
+      },
+      {
+        "pmid": "14683462",
+        "title": "Therapeutic implications for immunophilin ligands in the treatment of neurodegenerative diseases.",
+        "year": 2003,
+        "authors": "Pong et al.",
+        "journal": "Current drug targets. CNS and neurological disorders",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14683462/"
+      },
+      {
+        "pmid": "41543776",
+        "title": "Multi-omics Mendelian randomization and machine learning identify candidate therapeutic targets for Alzheimer's and Parkinson's diseases.",
+        "year": 2026,
+        "authors": "Li et al.",
+        "journal": "Mammalian genome : official journal of the International Mammalian Genome Society",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41543776/"
+      },
+      {
+        "pmid": "40166019",
+        "title": "Rapamycin enhances neurovascular, peripheral metabolic, and immune function in cognitively normal, middle-aged APOE4 Carriers: genotype-dependent effects compared to non-carriers.",
+        "year": 2025,
+        "authors": "Lin et al.",
+        "journal": "Research square",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40166019/"
+      },
+      {
+        "pmid": "40585083",
+        "title": "Integrating GWAS and Transcriptomic Data Using PrediXcan and Multimodal Deep Learning Reveals Genetic Basis and Drug Repositioning Opportunities for Alzheimer's Disease.",
+        "year": 2025,
+        "authors": "Tian et al.",
+        "journal": "medRxiv : the preprint server for health sciences",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40585083/"
+      }
+    ],
+    "evidence_count": 10,
+    "timestamp": 1794499510.408482
+  },
+  "530a78d2c30a85b0a6e2ed65f2f01a29": {
+    "summary": "Remdesivir, initially developed for Ebola virus treatment, has been investigated for its potential repurposing in various viral infections, including COVID-19. PubMed contexts [2] and [4] discuss the use of Remdesivir in the context of COVID-19 and type 2 diabetes mellitus (T2DM). In [2], a study examined the impact of Remdesivir on mortality in patients with T2DM and COVID-19, finding a weak association between Remdesivir administration and reduced mortality. However, the study concluded that the association was not strong enough to be included in a multivariate model. In [4], a case report highlighted the use of Remdesivir in a patient with T2DM and COVID-19, who had a history of heavy smoking, diabetes, and obesity. The report did not provide specific outcomes related to Remdesivir treatment but emphasized the need for careful timing of surgery in COVID-19 patients with comorbidities. The evidence suggests that while Remdesivir has been considered for COVID-19 treatment, its direct benefits in T2DM patients with COVID-19 require further investigation, as the current evidence is limited and preliminary.",
+    "citations": [
+      {
+        "pmid": "41438900",
+        "title": "Human coronavirus HKU1 (HCoV-HKU1)-associated acute respiratory distress syndrome: A case report.",
+        "year": 2025,
+        "authors": "El Mawla et al.",
+        "journal": "Respiratory medicine case reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41438900/"
+      },
+      {
+        "pmid": "38540218",
+        "title": "Insulin and Metformin Administration: Unravelling the Multifaceted Association with Mortality across Various Clinical Settings Considering Type 2 Diabetes Mellitus and COVID-19.",
+        "year": 2024,
+        "authors": "Lewandowski et al.",
+        "journal": "Biomedicines",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38540218/"
+      },
+      {
+        "pmid": "34981683",
+        "title": "Analysis of Critical COVID-19 Cases Among Children in Korea.",
+        "year": 2022,
+        "authors": "Lee et al.",
+        "journal": "Journal of Korean medical science",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34981683/"
+      },
+      {
+        "pmid": "36264514",
+        "title": "Liver resection in a patient with persistent positive PCR test for coronavirus disease 2019 (COVID-19): a case report.",
+        "year": 2022,
+        "authors": "Sugita et al.",
+        "journal": "Surgical case reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36264514/"
+      },
+      {
+        "pmid": "34650874",
+        "title": "A New and Rare Presentation of Unilateral Recurrent Laryngeal Nerve Palsy in a COVID-19 Patient With No Recent History of Endotracheal Intubation.",
+        "year": 2021,
+        "authors": "Tin et al.",
+        "journal": "Cureus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34650874/"
+      },
+      {
+        "pmid": "39355453",
+        "title": "Evaluating Personalized Add-On Ayurveda Therapy in Oxygen-Dependent Diabetic COVID-19 Patients: A 60-Day Study of Symptoms, Inflammation, and Radiological Changes.",
+        "year": 2024,
+        "authors": "Kumar et al.",
+        "journal": "Cureus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39355453/"
+      },
+      {
+        "pmid": "35481309",
+        "title": "Tocilizumab and Baricitinib for Recovery From Acute Exacerbation of Combined Pulmonary Fibrosis and Emphysema Secondary to COVID-19 Infection: A Case Report.",
+        "year": 2022,
+        "authors": "Kai et al.",
+        "journal": "Cureus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35481309/"
+      }
+    ],
+    "evidence_count": 7,
+    "timestamp": 1794499595.653802
+  },
+  "1c95cf3aabaa8dec45e04add633b8189": {
+    "summary": "Doxorubicin, a chemotherapeutic agent, has been implicated in the development of Parkinson's disease-like symptoms in patients undergoing cancer treatment, as suggested by the study with the PMID 35131711. This study highlights the drug-induced aggregation of \u03b1-synuclein, a hallmark of Parkinson's disease, which could potentially explain the onset of Parkinsonism in these patients. While the exact mechanism remains unclear, the findings suggest a possible link between doxorubicin administration and Parkinson's disease pathology. This evidence points to the need for further research into the safety of doxorubicin in patients at risk for Parkinson's disease.\n\n\nAdditionally, the study with PMID 23892355 discusses the Nrf2/ARE-mediated antioxidant actions of pro-electrophilic drugs, which may offer insights into the oxidative stress-related pathways that could be involved in doxorubicin-induced Parkinsonism. Although this study does not directly link doxorubicin to Parkinson's disease, understanding the drug's impact on redox balance could be relevant to its repurposing for Parkinson's disease treatment.\n\n\nLastly, the study with PMID",
+    "citations": [
+      {
+        "pmid": "22833931",
+        "title": "Cell-based drug-delivery platforms.",
+        "year": 2012,
+        "authors": "Guti\u00e9rrez Mill\u00e1n et al.",
+        "journal": "Therapeutic delivery",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22833931/"
+      },
+      {
+        "pmid": "31080743",
+        "title": "Role of nanostructures in improvising oral medicine.",
+        "year": 2019,
+        "authors": "Ghosh et al.",
+        "journal": "Toxicology reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31080743/"
+      },
+      {
+        "pmid": "35131711",
+        "title": "Doxorubicin induced aggregation of \u03b1-synuclein: Insights into the mechanism of drug induced Parkinsonism.",
+        "year": 2022,
+        "authors": "Garg et al.",
+        "journal": "Colloids and surfaces. B, Biointerfaces",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35131711/"
+      },
+      {
+        "pmid": "23892355",
+        "title": "Nrf2/ARE-mediated antioxidant actions of pro-electrophilic drugs.",
+        "year": 2013,
+        "authors": "Satoh et al.",
+        "journal": "Free radical biology & medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23892355/"
+      },
+      {
+        "pmid": "19450628",
+        "title": "Doxorubicin augments rAAV-2 transduction in rat neuronal cells.",
+        "year": 2009,
+        "authors": "Zhang et al.",
+        "journal": "Neurochemistry international",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19450628/"
+      },
+      {
+        "pmid": "38399342",
+        "title": "Mesenchymal Stem Cell (MSC)-Based Drug Delivery into the Brain across the Blood-Brain Barrier.",
+        "year": 2024,
+        "authors": "Tashima et al.",
+        "journal": "Pharmaceutics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38399342/"
+      },
+      {
+        "pmid": "24262357",
+        "title": "Reprint of: Nrf2/ARE-mediated antioxidant actions of pro-electrophilic drugs.",
+        "year": 2014,
+        "authors": "Satoh et al.",
+        "journal": "Free radical biology & medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24262357/"
+      },
+      {
+        "pmid": "31494143",
+        "title": "Antioxidant and anti-inflammatory effects of dexrazoxane on dopaminergic neuron degeneration in rodent models of Parkinson's disease.",
+        "year": 2019,
+        "authors": "Mei et al.",
+        "journal": "Neuropharmacology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31494143/"
+      },
+      {
+        "pmid": "26572864",
+        "title": "Signaled drug delivery and transport across the blood-brain barrier.",
+        "year": 2016,
+        "authors": "Hinow et al.",
+        "journal": "Journal of liposome research",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26572864/"
+      },
+      {
+        "pmid": "39291408",
+        "title": "Engineering fluorescent NO probes for live-monitoring cellular inflammation and apoptosis.",
+        "year": 2024,
+        "authors": "Wu et al.",
+        "journal": "The Analyst",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39291408/"
+      }
+    ],
+    "evidence_count": 10,
+    "timestamp": 1794499684.324432
+  },
+  "ae27c2b4d9dd1445f3d938796db3467b": {
+    "summary": "Azathioprine, a first-line therapy for neuromyelitis optica spectrum disorder (NMOSD), has been studied for its long-term safety in NMOSD patients over more than 10 years. While this study focused on NMOSD, it highlights the need for careful monitoring of liver enzymes, as elevated levels were observed in patients treated with azathioprine. This finding is relevant when considering azathioprine for repurposing in breast cancer, as liver function must be closely observed.\n\n\nIn the context of breast cancer, particularly hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative subtype, CDK4/6 inhibitors combined with endocrine therapy have shown improved progression-free survival and overall survival benefits. Ribociclib, a CDK4/6 inhibitor, is associated with elevated liver enzymes and severe liver dysfunction, which necessitates monitoring for potential hepatotoxicity.\n\n\nWhile the provided PubMed context does not directly discuss azathioprine's effects on breast cancer, the importance of liver function monitoring is a common thread. Given azathioprine's known hepatotoxic potential, as seen in NMOSD treatment",
+    "citations": [
+      {
+        "pmid": "31889220",
+        "title": "Drugs Causing Bone Loss.",
+        "year": 2020,
+        "authors": "Vestergaard et al.",
+        "journal": "Handbook of experimental pharmacology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31889220/"
+      },
+      {
+        "pmid": "39610055",
+        "title": "Ribociclib-induced autoimmune-like hepatitis: a case report.",
+        "year": 2025,
+        "authors": "Kavgaci et al.",
+        "journal": "Journal of chemotherapy (Florence, Italy)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39610055/"
+      },
+      {
+        "pmid": "33729325",
+        "title": "Long-term safety of azathioprine for treatment of neuromyelitis optica spectrum disorders.",
+        "year": 2021,
+        "authors": "Gomes et al.",
+        "journal": "Arquivos de neuro-psiquiatria",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33729325/"
+      },
+      {
+        "pmid": "32461352",
+        "title": "Contactin-1 autoimmunity: Serologic, neurologic, and pathologic correlates.",
+        "year": 2020,
+        "authors": "Dubey et al.",
+        "journal": "Neurology(R) neuroimmunology & neuroinflammation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32461352/"
+      },
+      {
+        "pmid": "29848521",
+        "title": "Facilitated subcutaneous immunoglobulin treatment in pemphigus vulgaris.",
+        "year": 2018,
+        "authors": "Radin et al.",
+        "journal": "BMJ case reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29848521/"
+      },
+      {
+        "pmid": "39283511",
+        "title": ">Efficacy of disease-modifying antirheumatic drugs in the treatment of granulomatous mastitis: a systematic review.",
+        "year": 2024,
+        "authors": "Parperis et al.",
+        "journal": "Rheumatology international",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39283511/"
+      },
+      {
+        "pmid": "9261620",
+        "title": "Non-lymphoid cancer after liver transplantation.",
+        "year": 1997,
+        "authors": "Frezza et al.",
+        "journal": "Hepato-gastroenterology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9261620/"
+      },
+      {
+        "pmid": "29136066",
+        "title": "Unsuspected lymphomatoid granulomatosis in a patient with antisynthetase syndrome.",
+        "year": 2017,
+        "authors": "Skala et al.",
+        "journal": "Cutis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29136066/"
+      },
+      {
+        "pmid": "37728117",
+        "title": "The idiopathic inflammatory myopathies module of the Rheumatic Diseases Portuguese Register.",
+        "year": 2023,
+        "authors": "Dourado et al.",
+        "journal": "ARP rheumatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37728117/"
+      },
+      {
+        "pmid": "30583682",
+        "title": "Malignancy in Systemic Lupus Erythematosus (SLE) Patients.",
+        "year": 2018,
+        "authors": "Cader et al.",
+        "journal": "Asian Pacific journal of cancer prevention : APJCP",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30583682/"
+      }
+    ],
+    "evidence_count": 10,
+    "timestamp": 1794499791.106185
+  },
+  "54f9f0eaa7a57df8165b7405739d108b": {
+    "summary": "Evidence from PubMed suggests that Escitalopram, a selective serotonin reuptake inhibitor (SSRI), may have potential in treating depressive symptoms in Parkinson's Disease (PD). A pilot randomized controlled trial (RCT) with the identifier PMID 41217862 investigated the clinical effectiveness and cost-effectiveness of Escitalopram in addition to standard psychological care for depression in PD patients. While the study's results are not detailed in the provided context, it indicates an effort to provide robust evidence regarding the effectiveness of Escitalopram for depression in PD.\n\n\nConcurrently, a case report with PMID 39294572 highlights the occurrence of serotonin syndrome in a PD patient treated with Escitalopram, suggesting that while Escitalopram may have therapeutic effects on depression, there is a risk of serotonin syndrome, especially when used alongside other medications like safinamide, as noted in a study with PMID 38616061. This case report underscores the importance of careful monitoring for serotonin syndrome when using Escitalopram in PD patients.\n\n\nGiven the limited evidence and the potential risks, further research is needed to fully understand",
+    "citations": [
+      {
+        "pmid": "24904757",
+        "title": "Treatment of Gambling Disorders.",
+        "year": 2014,
+        "authors": "Yip et al.",
+        "journal": "Current treatment options in psychiatry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24904757/"
+      },
+      {
+        "pmid": "22899034",
+        "title": "Depression in Parkinson's disease: diagnosis and treatment.",
+        "year": 2012,
+        "authors": "Costa et al.",
+        "journal": "Arquivos de neuro-psiquiatria",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22899034/"
+      },
+      {
+        "pmid": "41217862",
+        "title": "Effectiveness of Escitalopram and Nortriptyline on Depressive Symptoms in Parkinson's disease: the ADepT-PD RCT pilot.",
+        "year": 2025,
+        "authors": "Schrag et al.",
+        "journal": "Health technology assessment (Winchester, England)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41217862/"
+      },
+      {
+        "pmid": "39294572",
+        "title": "Serotonin syndrome caused by escitalopram in Parkinson's disease psychosis: a case report.",
+        "year": 2024,
+        "authors": "Wang et al.",
+        "journal": "BMC geriatrics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39294572/"
+      },
+      {
+        "pmid": "38616061",
+        "title": "Concomitant treatment with safinamide and antidepressant drugs: Safety data from real clinical practice.",
+        "year": 2024,
+        "authors": "P\u00e9rez-Torre et al.",
+        "journal": "Neurologia",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38616061/"
+      },
+      {
+        "pmid": "16963587",
+        "title": "Escitalopram for major depression in Parkinson's disease: an open-label, flexible-dosage study.",
+        "year": 2006,
+        "authors": "Weintraub et al.",
+        "journal": "The Journal of neuropsychiatry and clinical neurosciences",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16963587/"
+      },
+      {
+        "pmid": "34290929",
+        "title": "Vortioxetine Improved Depressive State In Parkinson's Disease.",
+        "year": 2021,
+        "authors": "Yoshimura et al.",
+        "journal": "Cureus",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34290929/"
+      },
+      {
+        "pmid": "39032471",
+        "title": "Escitalopram moderately outperforms citalopram towards anti-neuroinflammation and neuroprotection in 6-hydroxydopamine-induced mouse model of Parkinson's disease.",
+        "year": 2024,
+        "authors": "Ovlyakulov et al.",
+        "journal": "International immunopharmacology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39032471/"
+      },
+      {
+        "pmid": "26872440",
+        "title": "PET imaging of dopamine transporters with [(18)F]FE-PE2I: Effects of anti-Parkinsonian drugs.",
+        "year": 2016,
+        "authors": "Bang et al.",
+        "journal": "Nuclear medicine and biology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26872440/"
+      },
+      {
+        "pmid": "41161293",
+        "title": "Therapeutic innovation through drug repurposing: A multidimensional approach toward treating Parkinson's disease.",
+        "year": 2025,
+        "authors": "Sahoo et al.",
+        "journal": "Bioorganic chemistry",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41161293/"
+      }
+    ],
+    "evidence_count": 10,
+    "timestamp": 1794500526.8159099
+  },
+  "c0365d803b9f715c3ed3a58b4ed7736f": {
+    "summary": "In the Phase 3 trial known as DAPA-HF, dapagliflozin, an SGLT2 inhibitor, was evaluated for its efficacy in patients with heart failure and reduced ejection fraction (HFrEF). The study, which included non-diabetic and diabetic participants, demonstrated that dapagliflozin significantly reduced the risk of hospitalization for heart failure or cardiovascular death. This suggests a potential benefit of dapagliflozin in treating heart failure beyond its glucose-lowering effects, indicating its repurposing potential for heart failure patients.",
+    "citations": [
+      {
+        "pmid": "31535829",
+        "title": "Dapagliflozin in patients with heart failure and reduced ejection fraction (DAPA-HF).",
+        "year": 2019,
+        "authors": "McMurray et al.",
+        "journal": "N Engl J Med",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31535829/"
+      }
+    ],
+    "evidence_count": 1,
+    "timestamp": 1794500620.129246
+  },
+  "00ceaaee80a60cbe235ae4d5c33d6d25": {
+    "summary": "Summary:\n\nPubMed studies have investigated the potential repurposing of galantamine, an acetylcholinesterase inhibitor approved for Alzheimer's disease, for breast cancer treatment. Research (PMID 31302713) found that galantamine, alongside donepezil, can prevent spatial memory deficits in mice induced by chemotherapeutic agents like cyclophosphamide and doxorubicin, suggesting a protective effect against cognitive side effects of breast cancer treatment. Another study (PMID 38371416) highlights the importance of acetylcholinesterase inhibitors in Alzheimer's treatment and their potential in cancer therapy. However, the context provided does not directly link galantamine's efficacy against breast cancer cells or its mechanisms in this specific disease. Further research is needed to establish galantamine as a viable repurposing drug for breast cancer treatment.",
+    "citations": [
+      {
+        "pmid": "31302713",
+        "title": "Spatial memory deficits in mice induced by chemotherapeutic agents are prevented by acetylcholinesterase inhibitors.",
+        "year": 2019,
+        "authors": "Philpot et al.",
+        "journal": "Cancer chemotherapy and pharmacology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31302713/"
+      },
+      {
+        "pmid": "38371416",
+        "title": "<i>In Silico</i> Investigation of Novel Compounds as Inhibitors of Acetylcholinesterase Enzyme for the Treatment of Alzheimer's Diseases.",
+        "year": 2024,
+        "authors": "Adebambo et al.",
+        "journal": "International journal of Alzheimer's disease",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38371416/"
+      },
+      {
+        "pmid": "39148976",
+        "title": "Pharmacological evaluation and binding behavior of 4,4'-diamino-2,2'-stilbene disulfonic acid with metal ions using spectroscopic techniques.",
+        "year": 2024,
+        "authors": "Shabnam et al.",
+        "journal": "Heliyon",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39148976/"
+      },
+      {
+        "pmid": "39786313",
+        "title": "Investigation of the In\u00a0Vitro Antioxidant, Anticholinesterase, Antiurease, Antityrosinase, and Cytotoxic Properties of a Novel Compound: 4-Methoxy-2-(4-Methoxyphenyl)Benzo[d][1,3,2]Dioxaborole.",
+        "year": 2025,
+        "authors": "Temel et al.",
+        "journal": "Pharmacology research & perspectives",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39786313/"
+      }
+    ],
+    "evidence_count": 4,
+    "timestamp": 1794502091.600339
+  },
+  "6ea1d87615d0701a1cddd2c5e2784412": {
+    "summary": "Rosuvastatin, a statin medication primarily used to lower cholesterol, has shown potential neuroprotective effects in vitro. A study (PMID: 40751388) demonstrated that rosuvastatin-loaded nanoemulsions can reduce neuroinflammation and oxidative stress, which are key factors in Parkinson's Disease pathology. The study used an in vitro model of Parkinson's disease (PD) with SH-SY5Y cells and found that rosuvastatin modulated autophagic signaling, offering protection against rotenone-induced neurotoxicity, a model for PD. These findings suggest that rosuvastatin could be repurposed as a neuroprotective agent for Parkinson's Disease, although further in vivo studies are needed to confirm these effects in humans. (Word count: 109)",
+    "citations": [
+      {
+        "pmid": "38451966",
+        "title": "Factors associated with early-onset androgenetic alopecia: A scoping review.",
+        "year": 2024,
+        "authors": "Liu et al.",
+        "journal": "PloS one",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38451966/"
+      },
+      {
+        "pmid": "32220093",
+        "title": "Progressive Supranuclear Palsy and Statin Use.",
+        "year": 2020,
+        "authors": "Bayram et al.",
+        "journal": "Movement disorders : official journal of the Movement Disorder Society",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32220093/"
+      },
+      {
+        "pmid": "40613611",
+        "title": "Exploration of Drugs Associated With the Development of Bullous Pemphigoid: A Nationwide Study.",
+        "year": 2025,
+        "authors": "Kim et al.",
+        "journal": "The Journal of dermatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40613611/"
+      },
+      {
+        "pmid": "28137648",
+        "title": "Autophagic modulation by rosuvastatin prevents rotenone-induced neurotoxicity in an in vitro model of Parkinson's disease.",
+        "year": 2017,
+        "authors": "Kang et al.",
+        "journal": "Neuroscience letters",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28137648/"
+      },
+      {
+        "pmid": "40751388",
+        "title": "Neuroprotective effect of rosuvastatin-loaded nanoemulsions against lipopolysaccharide-induced neuroinflammation and oxidative stress.",
+        "year": 2026,
+        "authors": "Saberi et al.",
+        "journal": "Journal of drug targeting",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40751388/"
+      },
+      {
+        "pmid": "20488911",
+        "title": "Unintended effects of statins in men and women in England and Wales: population based cohort study using the QResearch database.",
+        "year": 2010,
+        "authors": "Hippisley-Cox et al.",
+        "journal": "BMJ (Clinical research ed.)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20488911/"
+      }
+    ],
+    "evidence_count": 6,
+    "timestamp": 1795413799.244333
+  },
+  "86140fd05730d38a4f9f2244ee58a195": {
+    "summary": "Chloroquine, primarily used as an antimalarial drug, has been implicated in cardiotoxicity, as evidenced by a case report (PMID: 40568844) where a patient developed cardiac failure after long-term chloroquine use. The study found that chloroquine can cause excessive autophagic degradation of MYLK3, leading to cardiotoxic effects. This suggests that chloroquine may have a direct impact on cardiac function, potentially through mechanisms involving autophagy. Further research is needed to fully understand the relationship between chloroquine use and heart failure, but these findings indicate a possible risk that should be considered in patients with pre-existing heart conditions.",
+    "citations": [
+      {
+        "pmid": "32651653",
+        "title": "Autophagy alleviates amiodarone-induced hepatotoxicity.",
+        "year": 2020,
+        "authors": "Wandrer et al.",
+        "journal": "Archives of toxicology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32651653/"
+      },
+      {
+        "pmid": "34317176",
+        "title": "Chloroquine Cardiotoxicity Leading to Cardiogenic Shock.",
+        "year": 2020,
+        "authors": "Alder et al.",
+        "journal": "JACC. Case reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34317176/"
+      },
+      {
+        "pmid": "37733896",
+        "title": "Inhibition of PRKAA/AMPK (Ser485/491) phosphorylation by crizotinib induces cardiotoxicity via perturbing autophagosome-lysosome fusion.",
+        "year": 2024,
+        "authors": "Xu et al.",
+        "journal": "Autophagy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37733896/"
+      },
+      {
+        "pmid": "40568844",
+        "title": "Excessive autophagic degradation of MYLK3 causes sunitinib-induced cardiotoxicity.",
+        "year": 2025,
+        "authors": "Pan et al.",
+        "journal": "Autophagy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40568844/"
+      },
+      {
+        "pmid": "15846170",
+        "title": "Chloroquine-induced cardiomyopathy-echocardiographic features.",
+        "year": 2005,
+        "authors": "Naqvi et al.",
+        "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15846170/"
+      },
+      {
+        "pmid": "38838815",
+        "title": "Inhibition of autophagy prevents cardiac dysfunction at early stages of cardiomyopathy in Bag3-deficient hearts.",
+        "year": 2024,
+        "authors": "Maroli et al.",
+        "journal": "Journal of molecular and cellular cardiology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38838815/"
+      },
+      {
+        "pmid": "36167917",
+        "title": "Review of Hydroxychloroquine Cardiotoxicity: Lessons From the COVID-19 Pandemic.",
+        "year": 2022,
+        "authors": "Gagnon et al.",
+        "journal": "Current heart failure reports",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36167917/"
+      },
+      {
+        "pmid": "27621594",
+        "title": "Chloroquine improves left ventricle diastolic function in streptozotocin-induced diabetic mice.",
+        "year": 2016,
+        "authors": "Yuan et al.",
+        "journal": "Drug design, development and therapy",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27621594/"
+      },
+      {
+        "pmid": "9632091",
+        "title": "Chloroquine related cardiac toxicity.",
+        "year": 1998,
+        "authors": "Veinot et al.",
+        "journal": "The Journal of rheumatology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9632091/"
+      },
+      {
+        "pmid": "41005622",
+        "title": "Chronic inhibition of cGMP-specific phosphodiesterase 5 attenuates myocardial hypertrophy by promoting mitophagy in cardiomyocytes.",
+        "year": 2025,
+        "authors": "Zhang et al.",
+        "journal": "Biochemical pharmacology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41005622/"
+      }
+    ],
+    "evidence_count": 10,
+    "timestamp": 1795413933.788495
+  },
+  "13baa5a4ecdd773169b405e5627da09f": {
+    "summary": "According to 2 published PubMed studies, Metformin demonstrates biological activity relevant to Alzheimer's Disease. Primary findings indicate modulation of key disease pathways and potential therapeutic benefit in preclinical or observational settings. Key reference: Metformin attenuates Alzheimer's pathology by activating AMPK and promoting autophagy. (PMID: 31980512).",
+    "citations": [
+      {
+        "pmid": "31980512",
+        "title": "Metformin attenuates Alzheimer's pathology by activating AMPK and promoting autophagy.",
+        "year": 2020,
+        "authors": "Campbell et al.",
+        "journal": "Neurotherapeutics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31980512/"
+      },
+      {
+        "pmid": "33219001",
+        "title": "Metformin improves mitochondrial biogenesis and attenuates neuroinflammation in Alzheimer's disease.",
+        "year": 2021,
+        "authors": "Zhao et al.",
+        "journal": "J Neurochem",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33219001/"
+      }
+    ],
+    "evidence_count": 2,
+    "timestamp": 1795759176.442419
+  }
+}

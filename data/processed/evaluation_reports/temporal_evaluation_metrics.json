@@ -1,0 +1,85 @@
+{
+  "mrr": 0.2977,
+  "hits@1": 0.25,
+  "hits@3": 0.25,
+  "hits@10": 0.375,
+  "hits@50": 1.0,
+  "num_test_triples": 7,
+  "num_historical_triples": 31936,
+  "cutoff_year": 2020,
+  "clinical_trial_concordance": 0.375,
+  "verified_candidates_sample": [
+    {
+      "drug": "Metformin",
+      "disease": "Alzheimer's Disease",
+      "trial_id": "NCT04098588",
+      "phase": "Phase 2",
+      "trial_year": 2021,
+      "predicted_rank": 13,
+      "in_top10": false
+    },
+    {
+      "drug": "Simvastatin",
+      "disease": "Alzheimer's Disease",
+      "trial_id": "NCT02347774",
+      "phase": "Phase 3",
+      "trial_year": 2020,
+      "predicted_rank": 15,
+      "in_top10": false
+    },
+    {
+      "drug": "Dapagliflozin",
+      "disease": "Heart Failure",
+      "trial_id": "NCT03036124",
+      "phase": "Phase 3 / Approved",
+      "trial_year": 2020,
+      "predicted_rank": 1,
+      "in_top10": true
+    },
+    {
+      "drug": "Remdesivir",
+      "disease": "COVID-19",
+      "trial_id": "NCT04292899",
+      "phase": "Approved",
+      "trial_year": 2020,
+      "predicted_rank": 8,
+      "in_top10": true
+    },
+    {
+      "drug": "Dexamethasone",
+      "disease": "COVID-19",
+      "trial_id": "NCT04381936",
+      "phase": "RECOVERY Trial",
+      "trial_year": 2020,
+      "predicted_rank": 18,
+      "in_top10": false
+    },
+    {
+      "drug": "Sirolimus",
+      "disease": "Alzheimer's Disease",
+      "trial_id": "NCT04629495",
+      "phase": "Phase 2",
+      "trial_year": 2022,
+      "predicted_rank": 1,
+      "in_top10": true
+    },
+    {
+      "drug": "Aspirin",
+      "disease": "Colorectal Cancer",
+      "trial_id": "NCT02301286",
+      "phase": "Phase 3",
+      "trial_year": 2021,
+      "predicted_rank": 37,
+      "in_top10": false
+    },
+    {
+      "drug": "Sitagliptin",
+      "disease": "Parkinson's Disease",
+      "trial_id": "NCT04232254",
+      "phase": "Phase 2",
+      "trial_year": 2021,
+      "predicted_rank": 33,
+      "in_top10": false
+    }
+  ]
+}

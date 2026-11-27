@@ -1,0 +1,25 @@
+# Environments & Secrets
+.env
+venv/
+.venv/
+
+# Python & Pytest caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node dependencies (reinstalled with npm install)
+frontend/node_modules/
+
+# Large raw datasets (> 100 MB GitHub file limit; fetched by ETL)
+data/raw/*.gz
+data/raw/*.tsv
+data/raw/*.txt
+data/raw/*.csv
+
+# Logs, OS files, & backup artifacts
+logs/
+*.log
+.DS_Store
+README.md.bak

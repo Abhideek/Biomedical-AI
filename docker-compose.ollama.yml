@@ -1,0 +1,81 @@
+version: "3.9"
+
+# ==============================================================
+# Drug Repurposing Project — Ollama Service (Phi-3 mini)
+# ==============================================================
+# Runs the Ollama LLM server with phi3:mini model.
+# THE ONLY LLM used in this project is phi3:mini.
+# Models are persisted across container restarts.
+#
+# After first start, pull the model with:
+#   docker compose -f docker-compose.ollama.yml exec ollama \
+#     ollama pull phi3:mini
+#
+# Or use the init container below which auto-pulls on start.
+# ==============================================================
+
+services:
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: drp_ollama
+    restart: unless-stopped
+
+    ports:
+      - "11434:11434"
+
+    volumes:
+      - ollama_models:/root/.ollama
+
+    environment:
+      # Keep models warm in memory for 24 h (avoids cold-start on each request)
+      - OLLAMA_KEEP_ALIVE=24h
+      # Number of parallel requests
+      - OLLAMA_NUM_PARALLEL=${OLLAMA_NUM_PARALLEL:-1}
+      # Maximum loaded models
+      - OLLAMA_MAX_LOADED_MODELS=${OLLAMA_MAX_LOADED_MODELS:-1}
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:11434/api/tags || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+    networks:
+      - drp_network
+
+  # ──────────────────────────────────────────────────────────
+  # Init container — automatically pulls phi3:mini on startup
+  # Runs once and exits. Ollama must be healthy first.
+  # ──────────────────────────────────────────────────────────
+  ollama-init:
+    image: curlimages/curl:latest
+    container_name: drp_ollama_init
+    restart: "no"
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-phi3:mini}
+    entrypoint:
+      - sh
+      - -c
+      - |
+        echo "==> Pulling Ollama model: $${OLLAMA_MODEL}"
+        curl -sf -X POST http://ollama:11434/api/pull \
+          -H 'Content-Type: application/json' \
+          -d "{\"name\": \"$${OLLAMA_MODEL}\"}" \
+          --max-time 600
+        echo "==> Model pull complete."
+    networks:
+      - drp_network
+
+volumes:
+  ollama_models:
+    driver: local
+
+networks:
+  drp_network:
+    name: drp_network
+    driver: bridge
